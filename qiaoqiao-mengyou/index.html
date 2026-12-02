@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>俏俏梦游 · 四格</title>
+<style>
+  :root{
+    --paper:#fbf6ec;
+    --ink:#3b3630;
+    --ink-soft:#6f675c;
+    --line:#c9bfae;
+    --accent:#e8a598;
+    --blue:#a9c3d6;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    padding:48px 20px 64px;
+    background:
+      radial-gradient(circle at 20% 10%, #fffaf1 0%, transparent 55%),
+      radial-gradient(circle at 85% 85%, #f5eee0 0%, transparent 60%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"PingFang SC",serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:760px;
+    margin:0 auto;
+  }
+  header{
+    text-align:center;
+    margin-bottom:34px;
+  }
+  .kicker{
+    font-size:12px;
+    letter-spacing:.42em;
+    color:var(--ink-soft);
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  h1{
+    margin:0;
+    font-size:34px;
+    letter-spacing:.12em;
+    font-weight:600;
+  }
+  h1 .small{
+    display:block;
+    font-size:14px;
+    letter-spacing:.3em;
+    font-weight:400;
+    color:var(--ink-soft);
+    margin-top:12px;
+  }
+  .rule{
+    width:56px;
+    height:1px;
+    background:var(--line);
+    margin:22px auto 0;
+  }
+
+  .strip{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:26px 22px;
+  }
+  .panel{
+    position:relative;
+  }
+  .frame{
+    position:relative;
+    background:#fff;
+    border:1.5px solid var(--line);
+    border-radius:3px;
+    overflow:hidden;
+    box-shadow:0 10px 24px -16px rgba(59,54,48,.45);
+  }
+  .frame img{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  .num{
+    position:absolute;
+    top:10px;
+    left:10px;
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    background:rgba(251,246,236,.92);
+    border:1px solid var(--line);
+    color:var(--ink-soft);
+    font-size:12px;
+    line-height:22px;
+    text-align:center;
+    font-family:Georgia,serif;
+  }
+  .caption{
+    margin-top:12px;
+    font-size:15px;
+    line-height:1.85;
+  }
+  .narration{
+    color:var(--ink-soft);
+    font-size:13.5px;
+    letter-spacing:.04em;
+    padding-left:10px;
+    border-left:2px solid var(--blue);
+  }
+  .who{
+    color:var(--ink-soft);
+    font-size:13px;
+  }
+  .say{
+    position:relative;
+    display:inline;
+  }
+  .say mark{
+    background:linear-gradient(transparent 62%, rgba(232,165,152,.5) 62%);
+    color:inherit;
+    padding:0 2px;
+  }
+  .beat{
+    color:var(--accent);
+    font-weight:600;
+    letter-spacing:.06em;
+  }
+
+  footer{
+    margin-top:44px;
+    text-align:center;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    letter-spacing:.08em;
+  }
+  footer span{
+    display:inline-block;
+    padding:0 12px;
+  }
+  footer span + span{
+    border-left:1px solid var(--line);
+  }
+
+  @media (max-width:600px){
+    body{padding:34px 16px 48px;}
+    .strip{grid-template-columns:1fr;gap:28px;}
+    h1{font-size:27px;}
+    .caption{font-size:14.5px;}
+  }
+  @media print{
+    body{background:#fff;padding:0;}
+    .frame{box-shadow:none;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header>
+    <div class="kicker">a true story</div>
+    <h1>俏 俏 梦 游<span class="small">十二点整 · 一次失败的盘问</span></h1>
+    <div class="rule"></div>
+  </header>
+
+  <main class="strip">
+
+    <section class="panel">
+      <div class="frame">
+        <img src="panel-1.jpg" alt="深夜十二点，俏俏闭着眼睛从床上坐起来，脚在地上摸拖鞋">
+        <div class="num">1</div>
+      </div>
+      <div class="caption narration">深夜十二点。俏俏坐起来了。</div>
+    </section>
+
+    <section class="panel">
+      <div class="frame">
+        <img src="panel-2.jpg" alt="爸爸从门缝探头进来问俏俏干嘛去，俏俏摇头">
+        <div class="num">2</div>
+      </div>
+      <div class="caption">
+        <span class="who">爸爸：</span><span class="say">「俏俏？这么晚干嘛去——上洗手间啊？」</span><br>
+        <span class="who">俏俏：</span><span class="beat">（摇头）</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="frame">
+        <img src="panel-3.jpg" alt="俏俏闭着眼嗯嗯嗯，抬手指着自己戴着牙套的嘴">
+        <div class="num">3</div>
+      </div>
+      <div class="caption">
+        <span class="who">俏俏：</span><span class="say">「嗯嗯嗯——」</span> 抬手指了指嘴<br>
+        <span class="who">爸爸：</span><span class="say">「是忘戴牙套了？」</span><br>
+        <span class="who">俏俏：</span><span class="say"><mark>「带了。」</mark></span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="frame">
+        <img src="panel-4.jpg" alt="俏俏倒头呼呼大睡，爸爸举着半只手愣在床边">
+        <div class="num">4</div>
+      </div>
+      <div class="caption">
+        <span class="who">俏俏：</span><span class="beat">（倒头就睡）Zzz…</span><br>
+        <span class="who">爸爸：</span><span class="say">「……梦游？」</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>主演 · 俏俏</span><span>配角 · 爸爸</span><span>次日本人一概不知</span>
+  </footer>
+
+</div>
+</body>
+</html>
